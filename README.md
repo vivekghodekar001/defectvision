@@ -1,6 +1,16 @@
-# defectvision
+<p align="center"><img src="assets/banner.png" alt="defectvision banner" width="100%"></p>
 
-**Image defect classification on synthetic grayscale images — handcrafted features plus a random-forest classifier with a full evaluation report.**
+<h1 align="center">defectvision</h1>
+<p align="center"><b>Image defect classification on synthetic grayscale images — handcrafted features plus a random-forest classifier with a full evaluation report.</b></p>
+
+<p align="center">
+  <a href="https://github.com/vivekghodekar001/defectvision/actions/workflows/ci.yml"><img src="https://github.com/vivekghodekar001/defectvision/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <img src="https://img.shields.io/badge/python-3.11-blue" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
+  <a href="https://defectvision-seven.vercel.app"><img src="https://img.shields.io/badge/demo-live-brightgreen" alt="Live demo"></a>
+</p>
+
+<p align="center">🚀 <b>Live demo:</b> <a href="https://defectvision-seven.vercel.app">https://defectvision-seven.vercel.app</a></p>
 
 ## Features
 - Synthetic image generator: normal surfaces vs. dark defect blobs (NumPy, seeded)
@@ -17,7 +27,7 @@ test split ───────────────────────
 
 ## Quickstart
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/vivekghodekar001/defectvision.git
 cd defectvision
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt pytest
@@ -54,3 +64,7 @@ Tests: 3 passed.
 
 ## Tech stack
 Python, NumPy, scikit-learn, pytest. MIT license.
+
+---
+
+<p align="right"><sub>Demo project · synthetic/bundled data · metrics measured from local runs</sub></p>
