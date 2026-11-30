@@ -31,3 +31,18 @@ def train_models(X=None, y=None):
             "logistic_regression": {"accuracy": round(float(accuracy_score(yte, lr.predict(sc.transform(Xte)))), 4),
                                     "f1_macro": round(float(f1_score(yte, lr.predict(sc.transform(Xte)), average="macro")), 4)},
             "n_test": int(len(yte))}
+
+
+def export_rf_trees(model):
+    """Export a random forest as compact arrays for browser-side inference."""
+    trees = []
+    for est in model.estimators_:
+        t = est.tree_
+        trees.append({
+            "f": t.feature.tolist(),
+            "th": [round(float(v), 5) for v in t.threshold],
+            "l": t.children_left.tolist(),
+            "r": t.children_right.tolist(),
+            "v": [int(np.argmax(t.value[i][0])) for i in range(t.node_count)],
+        })
+    return trees
