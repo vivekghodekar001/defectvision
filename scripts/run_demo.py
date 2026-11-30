@@ -1,4 +1,4 @@
-import json, sys
-sys.path.insert(0, "src")
-from defectvision.core import evaluate
-print(json.dumps({"synthetic_defect_classification": evaluate()}, indent=2))
+from defectvision.core import train_models
+
+if __name__ == "__main__":
+    print(train_models())
