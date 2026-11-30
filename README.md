@@ -27,6 +27,7 @@ Steel-plate surface-fault classification on 1,941 real plates across 7 fault cla
 - Browser-side forest inference from exported tree arrays
 - Confusion-matrix analysis and feature importance
 - Top-3 class probabilities per plate
+- Input-first: type all 27 plate measurements into input boxes and classify your plate
 
 ## Architecture
 
